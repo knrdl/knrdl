@@ -14,3 +14,4 @@ My [blog](https://knrdl.github.io/) and current projects:
 - [rest2smtp](https://github.com/knrdl/rest2smtp) - Send mails via REST API. `MIT` `Rust`
 - [risto](https://github.com/knrdl/risto) - vanilla shopping list webapp. `MIT` `Rust`
 - [Spyfall](https://github.com/knrdl/spyfall) - Play spyfall. ([App](https://knrdl.github.io/spyfall/)) `MIT` `Javascript`
+- [wire.js](https://github.com/knrdl/wire.js) - Tiny library for reactive events. `MIT` `Javascript`
